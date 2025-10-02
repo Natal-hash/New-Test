@@ -1,4 +1,4 @@
 #inclede<iostream>
 int main(){
-std::cout<<"Hy"
+std::cout<<"Hy";
 }
